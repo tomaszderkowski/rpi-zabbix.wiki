@@ -12,3 +12,16 @@ After few minutes you can run docker container
 `docker container run -d -p 80:80 -p 3306:3306 -p 10051:10051`
 This command map all ports http, mysql and zabbix server.
 _port 3306 is optional if we dont need access to mysql server from outside_
+
+
+*   pl_PL
+*   en_US
+*   it_IT
+*   cs_CZ
+*   fr_FR
+*   ko_KR
+*   ja_JP
+*   pt_BR
+*   ru_RU
+*   sk_SK
+*   uk_UA
